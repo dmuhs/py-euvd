@@ -1,6 +1,11 @@
 # py-euvd
 
+[![PyPI](https://img.shields.io/pypi/v/py-euvd)](https://pypi.org/project/py-euvd/)
+[![Python](https://img.shields.io/pypi/pyversions/py-euvd)](https://pypi.org/project/py-euvd/)
+[![Platforms](https://img.shields.io/badge/platform-Linux%20%7C%20macOS%20%7C%20Windows-blue)](https://github.com/dmuhs/py-euvd/actions/workflows/ci.yml)
 [![CI](https://github.com/dmuhs/py-euvd/actions/workflows/ci.yml/badge.svg)](https://github.com/dmuhs/py-euvd/actions/workflows/ci.yml)
+[![Live API check](https://github.com/dmuhs/py-euvd/actions/workflows/live.yml/badge.svg)](https://github.com/dmuhs/py-euvd/actions/workflows/live.yml)
+[![License](https://img.shields.io/pypi/l/py-euvd)](https://github.com/dmuhs/py-euvd/blob/main/LICENSE)
 
 A Python client for the [EU Vulnerability Database](https://euvd.enisa.europa.eu) (EUVD), run by ENISA.
 
